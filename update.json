@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/danielyjart-dotcom/kongcase-release/releases/download/v1.0.0/KongCase_Setup_1.0.0.exe",
-  "sha256": "279a6c1346df791194e4ca105d279c9dbfe2a741ab957fef644980fcbf99ee2f",
-  "size": 3092736,
-  "notes": "첫 배포"
+  "version": "1.2.3",
+  "url": "https://github.com/danielyjart-dotcom/kongcase-release/releases/download/v1.2.3/KongCase_Setup_1.2.3.exe",
+  "sha256": "6da47b115ce7ae72d04834c82b5df55b87f61e7ba181d38bc6a3cb14b5f35f3d",
+  "size": 3102807,
+  "notes": "M3 기둥 구멍을 2.8 mm로 고침. 모서리 나사, 두꺼운 벽, 후크, 자석 귀 추가"
 }
